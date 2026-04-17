@@ -42,8 +42,8 @@ I am a passionate M.Tech CS student at Jain University FET, driven by a curiosit
 ## 📬 Get in Touch
 
 - 📧 Email: [shashankswaraj440@gmail.com](mailto:shashankswaraj440@gmail.com)
-- 💼 LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/shashank-swaraj/)
-- 🌐 Portfolio: [Your Portfolio]([link](https://shashankswaraj-portfolio.vercel.app/))
+- 💼 LinkedIn: [LinkedIn](https://www.linkedin.com/in/shashank-swaraj/)
+- 🌐 Portfolio: [Portfolio]([link](https://shashankswaraj-portfolio.vercel.app/))
 - 📱 Phone: +91 9142728559
 
 Thanks for stopping by! Let's build something awesome together. 🚀
