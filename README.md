@@ -17,13 +17,6 @@ I am a passionate M.Tech CS student at Jain University FET, driven by a curiosit
 | **Frameworks & Libraries** | [![My Skills](https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind)](https://skillicons.dev) |
 | **Tools** | [![My Skills](https://skillicons.dev/icons?i=git,docker,linux)](https://skillicons.dev) |
 
-## 🔭 Projects
-
-- 💰 **[Cash Book — Finance Dashboard](https://shashankswaraj-finance-dashboard.vercel.app/)** ([GitHub](https://github.com/Shashank-Swaraj/finance-dashboard.git))
-- 📷 **[Photographer Landing Page](https://photographer-website-jet.vercel.app/)** ([GitHub](https://github.com/Shashank-Swaraj/photographer-website.git))
-- 🔍 **[C++ Web Vulnerability Scanner](https://github.com/Shashank-Swaraj/Cyber-Scanner.git)**
-- 📡 **Portable Network Packet Sniffer** — Compact Raspberry Pi system for capturing and analyzing Wi-Fi traffic, with ongoing WPA3 research.
-
 ## 🌱 Currently Exploring
 
 - 🚀 Deepening full-stack skills with React and Node.js
