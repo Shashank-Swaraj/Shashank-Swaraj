@@ -2,8 +2,6 @@
 
 I am a passionate M.Tech CS student at Jain University FET, driven by a curiosity for technology. My journey involves delving into the world of computer science, exploring new ideas, and sharing my insights with the community.
 
-![Shashank-Swaraj's Stats](https://github-readme-stats.vercel.app/api?username=Shashank-Swaraj&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-
 ## 🚀 About Me
 
 - 🎓 Pursuing **B.Tech in Computer Science and Engineering** at Jain University FET Global Campus, Bangalore (Graduating June 2028).
