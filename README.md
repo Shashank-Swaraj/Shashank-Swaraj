@@ -1,6 +1,6 @@
 # Hi, I'm Shashank! 👋
 
-I am a passionate M.Tech CS student at Jain University FET, driven by a curiosity for technology. My journey involves delving into the world of computer science, exploring new ideas, and sharing my insights with the community.
+I am a passionate B.Tech CS student at Jain University FET, driven by a curiosity for technology. My journey involves delving into the world of computer science, exploring new ideas, and sharing my insights with the community.
 
 ## 🚀 About Me
 
